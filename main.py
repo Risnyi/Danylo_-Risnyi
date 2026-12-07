@@ -55,7 +55,8 @@ def complete_task(tasks: list[Task]) -> None:
 
 def main() -> None:
     tasks: list[Task] = []
-    print("Welcome to the Personal Task Manager!")
+    print("Welcome to Danylo Risnyi's Personal Task Manager!")
+    print("Version 2.0 - branch_danylo")
 
     while True:
         show_menu()
